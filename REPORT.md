@@ -108,3 +108,30 @@ Scripts: `scripts/blur/` (detection, window building, rendering, verification). 
 - `scripts/batch_audio_fix.sh`: the 52 audio-only fixes.
 - `scripts/meet2_sync.py`: voice-to-video sync map for Meet part 2 (English translation of the voice is in `data/meet2_voice_transcript_en.json`).
 - `scripts/special_edits.sh`: the Module 1 join, the Module 17 slide-6 splice, the LinkedIn blur and the dead-air trims.
+
+## Additional mobile recordings (second Drive folder, 14 iPhone clips)
+
+Phone-camera recordings of Google Meet and Canva on an Android phone, in Malayalam. 13 clips processed, 1 unusable.
+
+| New file | Length | Source | Blurred |
+|---|---|---|---|
+| Meet Mobile – 01 Start an Instant Meeting | 0:56 | IMG_1589 | contacts list with phone numbers (0:15–0:32); account email + phone on join screen (0:31–0:51) |
+| Meet Mobile – 02 Schedule a Class | 3:12 | IMG_1593 | contacts list (0:57–1:04); calendar account email (2:48–3:13); share-sheet contact (2:54–2:59) |
+| Meet Mobile – 03 Share the Meeting Link on WhatsApp | 1:37 | IMG_1600 | SMS inbox (1:14–1:22); chat contact name (1:21–1:37) |
+| Meet Mobile – 04 Mute and Unmute | 1:00 | IMG_1607 | — |
+| Meet Mobile – 05 Camera On and Off | 0:44 | IMG_1609 | — |
+| Meet Mobile – 06 Switch Front and Rear Camera | 0:55 | IMG_1611 | — |
+| Meet Mobile – 07 Chat with Students | 1:07 | IMG_1612 | — |
+| Meet Mobile – 08 Share Your Screen | 3:15 | IMG_1615 | — |
+| Meet Mobile – 09 Fix - Students Can't Hear You | 2:10 | IMG_1628 | — |
+| Meet Mobile – 10 Fix - Camera Not Working | 1:23 | IMG_1633 | — |
+| Canva Mobile – 01 Create a Canva Account | 1:44 | IMG_1647 | keyboard phone-number suggestions (0:44–1:07); Google account chooser (1:12–1:18) |
+| Canva Mobile – 02 Canva Interface for Teachers | 2:46 | IMG_1648 | — |
+| Canva Mobile – 03 Make a Presentation | 6:13 | IMG_1655 | — |
+
+- Audio was -26.5 to -29 LUFS; now -16 LUFS (two-pass loudnorm, 80 Hz high-pass). Converted from iPhone HEVC .MOV to H.264 .mp4, portrait 1080×1920.
+- Re-scanned after blurring: no readable email address or phone number remains (one keyboard number-row false positive).
+- **IMG_1646.MOV is broken on Drive** (35 MB, missing the index data), so it can't be played or repaired here. Re-upload it from the phone.
+- Content was understood from local Whisper transcripts (Malayalam → English).
+- Overlap with existing videos: clips 06, 08, 09, 10 and Canva 02 are new content. The rest repeat topics from *Google Meet Mobile (complete)* and *Canva Mobile* in shorter form. Suggested use: a "Quick Guide" sub-section in Modules 1 and 2.
+- Still not covered anywhere: pinning participants / layouts, and joining from a link with a second account.
